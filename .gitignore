@@ -7,3 +7,7 @@
 # file for local testing
 test_controller.py
 /main/controller.py
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
