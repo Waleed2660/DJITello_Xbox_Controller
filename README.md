@@ -24,7 +24,8 @@ Requires `Python 3.6` and above
 ## Usage
 - Turn on Tello Drone and connect to the drone's WiFi
 - Connect your Xbox Controller to your PC
-- Run `python main\TelloFlightController.py` to launch the script
+- Run `python main.py` to launch the script
+- Add `--video` to also show the drone's live camera feed: `python main.py --video`
 
 
 <a name="features"></a>
